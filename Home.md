@@ -1,5 +1,3 @@
-# Extracting Attractive App Aspects from App Reviews using Clustering Techniques based on Kano Model
-
 ## Introduction
 
 In this study, we aim to extract attractive mobile app aspects from app reviews, which increase users’ satisfaction significantly. We employ the Kano model to classify these features and use Natural Language Processing (NLP) and Machine Learning (ML) techniques for processing and analysis.
