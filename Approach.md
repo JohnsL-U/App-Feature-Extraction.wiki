@@ -1,3 +1,7 @@
+
+<img width="485" alt="Screenshot 2023-06-08 at 2 21 59 AM" src="https://github.com/JohnsL-U/App-Feature-Extraction/assets/93824716/386aafd1-527b-487b-8c3a-6c78271e2979">
+
+
 A. Data Collection and Preprocessing
 Each review is considered at sentence level since each sentence could have a different sentiment towards the aspect. 
 - 1st step is to split comments into sentences.
