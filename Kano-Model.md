@@ -1,4 +1,4 @@
-## KANO MODEL
+## Kano Model
 Kano model classifies features based on the impact of the presence or absence of a feature on users’ satisfaction. It can also be used to prioritize features. 
 
 Kano Model technique’s process consists of 3 steps:
