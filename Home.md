@@ -43,4 +43,4 @@ We made several improvements in our study, which included fetching reviews for t
 
 ## Comparison of Results
 
-Our project had significantly more features extracted from the reviews compared to the original study. More about this comparison can be found on the [Comparison of Results](https://github.com/JohnsL-U/App-Feature-Extraction/wiki/Comparison-of-Results) page.
+Our project had significantly more features extracted from the reviews compared to the original study. More about this comparison can be found at the bottom of [Results](https://github.com/JohnsL-U/App-Feature-Extraction/wiki/Results) page.
